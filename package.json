@@ -1,0 +1,15 @@
+{
+  "name": "susupadi",
+  "version": "0.1.0",
+  "description": "SusuPadi MVP prototype — WhatsApp-native susu with recurring MoMo debit (stubbed sandbox)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "demo": "node scripts/demo.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.17"
+  }
+}
